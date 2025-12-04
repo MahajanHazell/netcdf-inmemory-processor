@@ -1,0 +1,6 @@
+/target
+*.nc
+*.bin
+*.log
+.DS_Store
+
